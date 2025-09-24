@@ -1,0 +1,6 @@
+.env
+__pycache__
+.direnv
+discord.log
+db/*
+logs/*
